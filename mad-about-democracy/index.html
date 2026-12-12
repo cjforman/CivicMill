@@ -55,8 +55,11 @@
     .fmt a{margin:0 14px 0 0}
   }
   .banner{display:block;width:100%;max-width:560px;height:auto;margin:6px auto 26px;mix-blend-mode:multiply}
-  .where{margin:22px 0 6px;padding:16px 22px;background:var(--wash);border-left:5px solid var(--red);
+  .place{display:flex;align-items:center;gap:22px;margin:22px 0 6px}
+  .where{flex:1 1 auto;min-width:0;padding:16px 22px;background:var(--wash);border-left:5px solid var(--red);
     font:15.5px/1.55 ui-sans-serif,system-ui,sans-serif}
+  .pizza{flex:0 0 auto;height:96px;width:auto;mix-blend-mode:multiply}
+  @media (max-width:720px){.place{gap:12px} .pizza{height:72px}}
   .where b{font-size:17px}
   .event{padding:20px 0 6px;border-bottom:1px solid var(--line)}
   .event:last-of-type{border-bottom:0}
@@ -92,8 +95,11 @@
   <p>Civic Mill Madison believes democracy can be updated too. One of the newest ideas is also one of the oldest. In Ancient Athens, citizens were picked by lottery to judge the laws they lived by. Ireland has used the same idea to help change its constitution. Given time, good information and a fair process, regular people can make great decisions together.</p>
   <p>That is one idea among many. If you are Mad About Democracy too, join us for six evening conversations on new ideas in democracy, and on what Madison could try today to form a more perfect union.</p>
 
-  <div class="where"><b>Madison Central Library, Rooms 301 &amp; 302</b><br>
-  201 W. Mifflin Street, Madison, WI 53703 · 7:30 to 8:30 pm · Free, and so is the pizza</div>
+  <div class="place">
+    <div class="where"><b>Madison Central Library, Rooms 301 &amp; 302</b><br>
+    201 W. Mifflin Street, Madison, WI 53703 · 7:30 to 8:30 pm · Free, and so is the pizza</div>
+    <img class="pizza" src="pizza.png" alt="Free pizza">
+  </div>
 
   <h2 id="evenings">Six evenings</h2>
 
