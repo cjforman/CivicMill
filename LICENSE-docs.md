@@ -14,5 +14,6 @@ Full licence: https://creativecommons.org/licenses/by/4.0/legalcode
 The code — `CivicMillBoard.html` and everything under `tools/` — is under the
 MIT licence in [LICENSE](LICENSE).
 
-The Sortition USA name and logos in `assets/` are not covered by either
-licence. They identify the project and may not be used to imply endorsement.
+The Civic Mill and Sortition USA names and logos in `assets/` are not covered
+by either licence. They identify the project and its partner and may not be
+used to imply endorsement.

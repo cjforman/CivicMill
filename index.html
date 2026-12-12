@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CivicMill — the Saturday Board</title>
-<meta name="description" content="A public deliberation board run by Sortition USA: a noticeboard, coloured sticky notes, and a real decision from the Wisconsin Capitol put to passers-by.">
+<link rel="icon" type="image/svg+xml" href="assets/civic-mill-mark.svg">
+<meta name="description" content="A public deliberation board run by Civic Mill, partnered with Sortition USA: a noticeboard, coloured sticky notes, and a real decision from the Wisconsin Capitol put to passers-by.">
 <style>
   :root{--ink:#1a1a1f;--soft:#5d5d68;--line:#d7d2c6;--paper:#fdfcf8;
         --red:#c0392b;--wash:#f5f2ea}
@@ -15,10 +16,14 @@
   .sheet{max-width:52rem;margin:0 auto;background:var(--paper);
     padding:56px 60px 72px;box-shadow:0 2px 24px rgba(40,36,28,.12)}
   header{display:flex;align-items:center;justify-content:space-between;gap:26px;margin:0 0 22px}
-  header img{max-height:75px;max-width:45%;width:auto;height:auto;display:block}
   h1{margin:0;font-size:52px;line-height:1;letter-spacing:-.015em}
+  h1 img{display:block;height:104px;width:auto;max-width:100%;margin:-9px 0 -9px -9px}
   .kicker{margin-top:9px;font:600 15px/1 ui-sans-serif,system-ui,sans-serif;
     text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
+  .partner{flex:0 1 auto;min-width:0;max-width:40%;text-decoration:none;
+    font:600 12px/1 ui-sans-serif,system-ui,sans-serif;
+    text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
+  .partner img{display:block;max-height:64px;max-width:100%;width:auto;height:auto;margin-top:9px}
   h2{font-size:23px;line-height:1.25;margin:40px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
   p{margin:0 0 15px}
   a{color:inherit;text-decoration-color:var(--red);text-underline-offset:2px}
@@ -40,9 +45,10 @@
     font:13.5px/1.55 ui-sans-serif,system-ui,sans-serif;color:var(--soft)}
   @media (max-width:720px){
     .sheet{padding:32px 16px 52px}
-    header{flex-direction:column-reverse;align-items:flex-start;gap:14px}
-    header img{max-width:70%}
+    header{flex-direction:column;align-items:flex-start;gap:20px}
+    .partner{max-width:70%}
     h1{font-size:38px}
+    h1 img{height:84px}
     ul.docs li{flex-direction:column;gap:4px}
     .fmt{white-space:normal}
     .fmt a{margin:0 14px 0 0}
@@ -53,10 +59,13 @@
 <div class="sheet">
   <header>
     <div>
-      <h1>CivicMill</h1>
+      <h1><img src="assets/civic-mill-logo.svg" alt="Civic Mill"></h1>
       <div class="kicker">The Saturday Board</div>
     </div>
-    <img src="assets/sortition-usa-logo.png" alt="Sortition USA">
+    <a class="partner" href="https://sortitionusa.org/">
+      In partnership with
+      <img src="assets/sortition-usa-logo.png" alt="Sortition USA">
+    </a>
   </header>
 
   <p class="lead">Could the people buying bread and cheese on Capitol Square
@@ -131,7 +140,7 @@
   </ul>
 
   <footer>
-    A project of <a href="https://sortitionusa.org/">Sortition USA</a>.
+    Civic Mill is partnered with <a href="https://sortitionusa.org/">Sortition USA</a>.
     The board tool and scripts are MIT-licensed; the guides, reports, photographs and board data are
     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
     Source on <a href="https://github.com/cjforman/CivicMill">GitHub</a>.

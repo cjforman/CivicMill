@@ -1,6 +1,6 @@
 # CivicMill — house rules
 
-CivicMill is a Sortition USA project: the **Saturday Board**, a public
+CivicMill, partnered with Sortition USA, runs the **Saturday Board**, a public
 deliberation stall at the Dane County Farmers' Market in Madison. Visitors say
 what worries them about a real decision the Wisconsin Capitol has already
 taken, post a first idea, file it beside the ideas most like it, and trim the
@@ -19,7 +19,7 @@ https://cjforman.github.io/CivicMill/). Treat every commit as publication.
 | `guides/` | Field guide, steward's guide, steward's log. Hand-written HTML with a Markdown copy beside it, plus a PDF. |
 | `dockets/<city>/` | The questions. The public docket shows **issue cards only**. |
 | `events/YYYY-MM-DD-place-issue/` | One board run: `report.md`, `brief.md`, `board.json` (opens in the tool), `board-raw-transcription.json`, `photos/`, and the built `.html`/`.pdf`. |
-| `assets/` | Sortition USA logos. Not covered by the CC licence. |
+| `assets/` | Civic Mill and Sortition USA logos. Not covered by the CC licence. |
 | `tools/build_page.py` | Markdown → printable HTML for reports, briefs and dockets (stdlib only). |
 | `tools/print_pdf.py` | HTML → PDF through headless Edge, fitting wide tables to the page. |
 

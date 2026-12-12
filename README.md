@@ -2,7 +2,7 @@
 
 The Saturday Board: a noticeboard, a lot of coloured sticky notes, and a real
 decision from the Wisconsin State Capitol put to passers-by at the Dane County
-Farmers' Market in Madison. A project of [Sortition USA](https://sortitionusa.org/).
+Farmers' Market in Madison. Civic Mill is partnered with [Sortition USA](https://sortitionusa.org/).
 
 **Website:** https://cjforman.github.io/CivicMill/
 
@@ -14,7 +14,7 @@ Farmers' Market in Madison. A project of [Sortition USA](https://sortitionusa.or
 | [`guides/`](guides/) | How to run a board: the field guide, the steward's guide, and the steward's log (tally sheets). Each as a printable HTML page and a PDF. |
 | [`dockets/`](dockets/) | The questions. [`madison/madison-docket.md`](dockets/madison/madison-docket.md) lists the issue cards; each background brief is published in its event folder after the board has been run. |
 | [`events/`](events/) | One folder per board run, named `YYYY-MM-DD-place-issue`: the report, the background brief, the board data (`board.json` opens in the tool), and photographs. |
-| [`assets/`](assets/) | Sortition USA logos. |
+| [`assets/`](assets/) | Civic Mill and Sortition USA logos. |
 | [`tools/`](tools/) | `build_page.py`, which turns a report, brief or docket from Markdown into its printable HTML page. |
 
 Markdown is the source of truth for every report, brief and docket. After
@@ -85,5 +85,5 @@ can place notes accurately.
 
 The board tool and `tools/` are MIT-licensed ([LICENSE](LICENSE)). The guides,
 dockets, reports, photographs and board data are CC BY 4.0
-([LICENSE-docs.md](LICENSE-docs.md)). The Sortition USA logos are not covered
-by either.
+([LICENSE-docs.md](LICENSE-docs.md)). The Civic Mill and Sortition USA logos are
+not covered by either.
