@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Civic Mill Madison — the Saturday Board</title>
+<link rel="icon" type="image/svg+xml" href="../assets/civic-mill-mark.svg">
+<meta name="description" content="Civic Mill Madison runs the Saturday Board at the Dane County Farmers' Market: a noticeboard, coloured sticky notes, and a real decision from the Wisconsin Capitol put to passers-by.">
+<style>
+  :root{--ink:#1a1a1f;--soft:#5d5d68;--line:#d7d2c6;--paper:#fdfcf8;
+        --red:#c0392b;--wash:#f5f2ea}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--wash);color:var(--ink);
+    font:16.5px/1.65 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+  .sheet{max-width:52rem;margin:0 auto;background:var(--paper);
+    padding:56px 60px 72px;box-shadow:0 2px 24px rgba(40,36,28,.12)}
+  header{display:flex;align-items:center;justify-content:space-between;gap:26px;margin:0 0 22px}
+  h1{margin:0;font-size:52px;line-height:1;letter-spacing:-.015em}
+  h1 img{display:block;height:104px;width:auto;max-width:100%;margin:-9px 0 -9px -9px}
+  .kicker{margin-top:9px;font:600 15px/1 ui-sans-serif,system-ui,sans-serif;
+    text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
+  .partner{flex:0 1 auto;min-width:0;max-width:40%;text-decoration:none;
+    font:600 12px/1 ui-sans-serif,system-ui,sans-serif;
+    text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
+  .partner img{display:block;max-height:64px;max-width:100%;width:auto;height:auto;margin-top:9px}
+  h2{font-size:23px;line-height:1.25;margin:40px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+  p{margin:0 0 15px}
+  a{color:inherit;text-decoration-color:var(--red);text-underline-offset:2px}
+  .lead{font-size:18.5px}
+  .tool{display:block;margin:26px 0 8px;padding:18px 22px;border-left:5px solid var(--red);
+    background:var(--wash);text-decoration:none}
+  .tool b{display:block;font-size:20px}
+  .tool span{font:14.5px/1.5 ui-sans-serif,system-ui,sans-serif;color:var(--soft)}
+  .tool:hover b{text-decoration:underline;text-decoration-color:var(--red)}
+  ul.docs{list-style:none;margin:0;padding:0;font:15px/1.5 ui-sans-serif,system-ui,sans-serif}
+  ul.docs li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
+  ul.docs li:last-child{border-bottom:0}
+  .what{min-width:0}
+  .what b{display:block;font-weight:650}
+  .what span{color:var(--soft)}
+  .fmt{flex:0 0 auto;white-space:nowrap}
+  .fmt a{margin-left:12px}
+  footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);
+    font:13.5px/1.55 ui-sans-serif,system-ui,sans-serif;color:var(--soft)}
+  @media (max-width:720px){
+    .sheet{padding:32px 16px 52px}
+    header{flex-direction:column;align-items:flex-start;gap:20px}
+    .partner{max-width:70%}
+    h1{font-size:38px}
+    h1 img{height:84px}
+    ul.docs li{flex-direction:column;gap:4px}
+    .fmt{white-space:normal}
+    .fmt a{margin:0 14px 0 0}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div>
+      <h1><img src="../assets/civic-mill-madison-logo.svg" alt="Civic Mill Madison"></h1>
+      <div class="kicker">The Saturday Board</div>
+    </div>
+    <a class="partner" href="https://sortitionusa.org/">
+      In partnership with
+      <img src="../assets/sortition-usa-logo.png" alt="Sortition USA">
+    </a>
+  </header>
+
+  <p class="lead">Could the people buying bread and cheese on Capitol Square
+  make a better decision than the lawmakers in the building across the
+  street? Every Saturday we give them the chance to find out.</p>
+
+  <p>We take a real decision the Wisconsin State Capitol has already made,
+  with the vote cast and the results on the record, and put it to whoever
+  stops at our stall at the Dane County Farmers' Market in Madison. We don't
+  say which way the vote went. By the end of the day a noticeboard covered in
+  sticky notes has reached its own answer, and we set it beside what the
+  Capitol actually did.</p>
+
+  <p>Madison is where Civic Mill began. Our first board, on Saturday 5
+  September 2026, took on the Foxconn deal. You can read what the market came
+  up with, and how it compares with what really happened, in the
+  <a href="#boards">report below</a>. If you're in Madison on a Saturday, come
+  and add a note.</p>
+
+  <p>A visit takes about five minutes, and nobody runs the discussion.
+  <a href="../index.html">How the board works, and why we do it</a>, is on the
+  Civic Mill home page, along with everything you need to run a board of your
+  own.</p>
+
+  <h2>The questions</h2>
+  <ul class="docs">
+    <li><div class="what"><b>The Madison Docket</b><span>Nine decisions from the Wisconsin Capitol, as the issue cards visitors are given. Each background brief is published after its Saturday.</span></div>
+      <div class="fmt"><a href="../dockets/madison/madison-docket.html">Read</a><a href="../dockets/madison/madison-docket.pdf">PDF</a></div></li>
+  </ul>
+
+  <h2 id="boards">Boards we have run</h2>
+  <ul class="docs">
+    <li><div class="what"><b>The Foxconn Decision</b><span>Saturday 5 September 2026 · Capitol Square, Madison</span></div>
+      <div class="fmt"><a href="../events/2026-09-05-madison-foxconn/report.html">Report</a><a href="../events/2026-09-05-madison-foxconn/report.pdf">PDF</a><a href="../events/2026-09-05-madison-foxconn/brief.html">Brief</a><a href="https://github.com/cjforman/CivicMill/tree/main/events/2026-09-05-madison-foxconn">Data</a></div></li>
+  </ul>
+
+  <footer>
+    Civic Mill Madison is part of <a href="../index.html">Civic Mill</a>, which is partnered with
+    <a href="https://sortitionusa.org/">Sortition USA</a>.
+    The board tool and scripts are MIT-licensed; the guides, reports, photographs and board data are
+    <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    Source on <a href="https://github.com/cjforman/CivicMill">GitHub</a>.
+  </footer>
+</div>
+</body>
+</html>

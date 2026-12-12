@@ -10,6 +10,8 @@ Farmers' Market in Madison. Civic Mill is partnered with [Sortition USA](https:/
 
 | Folder | What it holds |
 |---|---|
+| [`index.html`](index.html) | The home page: who Civic Mill is, the key idea, and how to run a board. |
+| [`madison/`](madison/) | Civic Mill Madison's page: the Saturday Board at the Dane County Farmers' Market, its questions, and the boards run so far. |
 | [`CivicMillBoard.html`](CivicMillBoard.html) | The board tool. Turns a photograph of a finished board into data you can score and share. |
 | [`guides/`](guides/) | How to run a board: the field guide, the steward's guide, and the steward's log (tally sheets). Each as a printable HTML page and a PDF. |
 | [`dockets/`](dockets/) | The questions. [`madison/madison-docket.md`](dockets/madison/madison-docket.md) lists the issue cards; each background brief is published in its event folder after the board has been run. |
@@ -35,7 +37,7 @@ two in step.
    anything a passer-by wrote on a sign-up sheet before committing.
 2. Build the pages with `tools/build_page.py`, and print each to PDF.
 3. In the docket, mark the issue as run and link its report and brief.
-4. Add the event to [`index.html`](index.html).
+4. Add the event to its city page ([`madison/index.html`](madison/index.html)).
 
 ## The board tool
 

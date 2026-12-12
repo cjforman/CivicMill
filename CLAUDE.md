@@ -14,7 +14,8 @@ https://cjforman.github.io/CivicMill/). Treat every commit as publication.
 
 | Path | What it is |
 |---|---|
-| `index.html` | Landing page. Every guide, docket and event is listed here. |
+| `index.html` | Home page: who Civic Mill is, the key idea, where it began, and how to run a board. The guides and each city page are linked here. |
+| `madison/index.html` | Civic Mill Madison, the city page: the Saturday Board at the farmers' market, its docket, and every Madison event. A new city gets its own folder and page. |
 | `CivicMillBoard.html` | The board tool: one self-contained HTML file, no build, no dependencies. Its URL is shared, so it never moves. |
 | `guides/` | Field guide, steward's guide, steward's log. Hand-written HTML with a Markdown copy beside it, plus a PDF. |
 | `dockets/<city>/` | The questions. The public docket shows **issue cards only**. |
@@ -70,7 +71,7 @@ must stay, or Pages renders `report.md` over `report.html`.
    `brief.md` once the owner releases it.
 2. Build the HTML and print the PDFs.
 3. In the docket, mark the issue **Run** and link its report and brief.
-4. Add the event to `index.html` under "Boards we have run".
+4. Add the event to its city page (`madison/index.html`) under "Boards we have run".
 5. Check that every local link resolves before committing.
 
 ## Working practice
