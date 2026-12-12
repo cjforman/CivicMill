@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Steward's Log (V3)</title>
+<link rel="icon" type="image/svg+xml" href="../assets/civic-mill-mark.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
   :root {
@@ -81,10 +82,22 @@
     a { color: #111; text-decoration: none; }
     table { min-width: 0; } table.gates { min-width: 0; }
   }
+  .brand { float: right; height: 64px; width: auto; margin: -6px 0 8px 18px; }
+  .brand-dark { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .brand-light { display: none; }
+    :root:not([data-theme="light"]) .brand-dark { display: block; }
+  }
+  :root[data-theme="dark"] .brand-light { display: none; }
+  :root[data-theme="dark"] .brand-dark { display: block; }
+  @media (max-width: 560px) { .brand { float: none; margin: 0 0 0.6rem -6px; } }
+  @media print { .brand-light { display: block !important; } .brand-dark { display: none !important; } }
 </style>
 </head>
 <body>
 <div class="page">
+  <img class="brand brand-light" src="../assets/civic-mill-logo.svg" alt="Civic Mill">
+  <img class="brand brand-dark" src="../assets/civic-mill-logo-reversed.svg" alt="">
   <p class="kicker">CivicMill · The Saturday Board · V3</p>
   <h1>Steward's Log</h1>
   <p class="standfirst">One set per market day. Fill the header before opening; a gate stroke on the tally chart for every event as it

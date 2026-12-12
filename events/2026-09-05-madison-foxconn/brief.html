@@ -4,11 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Foxconn Decision — Background brief, 2017</title>
+<link rel="icon" type="image/svg+xml" href="../../assets/civic-mill-mark.svg">
 <style>
   .masthead{--mast:104px;display:flex;align-items:center;justify-content:space-between;
     gap:26px;margin:0 0 18px}
-  .masthead img{flex:0 1 auto;min-width:0;max-width:100%;
-    max-height:calc(var(--mast) * .72);width:auto;height:auto;display:block}
+  .marks{flex:0 1 auto;min-width:0;display:flex;flex-direction:column;
+    align-items:flex-end;gap:2px}
+  .marks img{display:block;width:auto;height:auto;min-width:0;max-width:100%}
+  .marks .brand{max-height:calc(var(--mast) * .7)}
+  /* the partner's logo sits under its caption and keeps its size when squeezed */
+  .partner{display:flex;flex-direction:column;align-items:flex-end;gap:4px;margin-right:6px;
+    white-space:nowrap;font:600 9.5px/1 ui-sans-serif,system-ui,sans-serif;
+    text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
+  .marks .partner img{flex:0 0 auto;max-width:none;height:calc(var(--mast) * .28)}
   .titleblock{display:flex;flex-direction:column;justify-content:center;
     height:var(--mast);flex:0 0 auto}
   .titleblock h1{margin:0;white-space:nowrap;
@@ -18,6 +26,10 @@
     text-transform:uppercase;color:var(--soft)}
   @media (max-width:720px){
     .masthead{--mast:64px;flex-direction:column-reverse;align-items:flex-start;gap:14px}
+    .marks{align-items:flex-start}
+    .marks .brand{max-height:84px;margin:0 0 0 -7px}
+    .partner{flex-direction:row;align-items:center;gap:8px;margin-right:0}
+    .marks .partner img{height:28px}
     .titleblock{height:auto}
     .titleblock h1,.titleblock .subtitle{white-space:normal}}
   :root{--ink:#1a1a1f;--soft:#5d5d68;--line:#d7d2c6;--paper:#fdfcf8;
@@ -61,7 +73,7 @@
 </head>
 <body>
 <div class="sheet">
-<header class="masthead"><div class="titleblock"><h1>The Foxconn Decision</h1><div class="subtitle">Background brief, 2017</div></div><img src="../../assets/sortition-usa-logo.png" alt="Sortition USA"></header>
+<header class="masthead"><div class="titleblock"><h1>The Foxconn Decision</h1><div class="subtitle">Background brief, 2017</div></div><div class="marks"><img class="brand" src="../../assets/civic-mill-madison-logo.svg" alt="Civic Mill Madison"><div class="partner">In partnership with <img src="../../assets/sortition-usa-logo.png" alt="Sortition USA"></div></div></header>
 <p><em>Background for the Saturday Board's Foxconn question, published after the board was run. Facts checked against the public record on 2026-08-28.</em></p>
 <p><b>Issue card.</b> "A famous company will build a huge factory here — but only if the state pays it billions in incentives it could spend on other things. What should the state do?"</p>
 <p><b>The problem.</b> Wisconsin's manufacturing employment had been eroding for decades. In 2017 the Taiwanese electronics giant Foxconn dangled a prize: a $10 billion LCD "megafactory" in Racine County, promising up to 13,000 jobs — if the state paid to win it over rival states.</p>

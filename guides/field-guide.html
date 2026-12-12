@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Saturday Board (V3)</title>
+<link rel="icon" type="image/svg+xml" href="../assets/civic-mill-mark.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
   :root {
@@ -66,10 +67,22 @@
   strong { font-weight: 700; }
   @media (max-width: 480px) { .step { grid-template-columns: 1.9rem 1fr; } .stepnum { font-size: 1.5rem; } }
   @media print { body { background: #fff; color: #111; font-size: 10.5pt; } .page { padding: 0.4in 0.5in; max-width: 100%; } h2 { break-after: avoid; } .step, .zones li, figure { break-inside: avoid; } }
+  .brand { float: right; height: 64px; width: auto; margin: -6px 0 8px 18px; }
+  .brand-dark { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .brand-light { display: none; }
+    :root:not([data-theme="light"]) .brand-dark { display: block; }
+  }
+  :root[data-theme="dark"] .brand-light { display: none; }
+  :root[data-theme="dark"] .brand-dark { display: block; }
+  @media (max-width: 560px) { .brand { float: none; margin: 0 0 0.6rem -6px; } }
+  @media print { .brand-light { display: block !important; } .brand-dark { display: none !important; } }
 </style>
 </head>
 <body>
 <div class="page">
+  <img class="brand brand-light" src="../assets/civic-mill-logo.svg" alt="Civic Mill">
+  <img class="brand brand-dark" src="../assets/civic-mill-logo-reversed.svg" alt="">
   <p class="kicker">A Saturday experiment · runs every market day · V3</p>
   <h1>The Saturday Board</h1>
   <p class="standfirst">Can a market crowd out-think the capitol?</p>

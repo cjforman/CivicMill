@@ -11,7 +11,9 @@ headings, paragraphs, bold/italic/code, links, tables, blockquotes, rules,
 lists, and images. An image line followed by an italic line becomes a figure
 with that line as its caption; consecutive figures of the same image are
 merged, captions kept in order. Links to other .md files point at their .html
-builds. The Sortition USA logo in assets/ heads every page.
+builds. The Civic Mill logo in assets/ heads every page, with the Sortition
+USA logo beneath it as the partner. A page that belongs to a city gets that
+city's Civic Mill lockup.
 """
 import html
 import os
@@ -22,23 +24,51 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 HERE = ROOT              # folder of the page being built; set per file
 
-# Letterhead: shown top right, level with the page title.
-LOGO_FILE = ROOT / "assets" / "sortition-usa-logo.png"
+# Letterhead: shown top right, level with the page title. The Civic Mill logo
+# comes first, with the partner's logo beneath it.
+ASSETS = ROOT / "assets"
+BRAND_FILE = ASSETS / "civic-mill-logo.svg"
+BRAND_ALT = "Civic Mill"
+ICON_FILE = ASSETS / "civic-mill-mark.svg"
+LOGO_FILE = ASSETS / "sortition-usa-logo.png"
 LOGO_ALT = "Sortition USA"
+
+
+def brand_for(folder):
+    """The Civic Mill lockup for a page in `folder`.
+
+    A page under dockets/<city>/ or events/<date>-<city>-<issue>/ gets
+    assets/civic-mill-<city>-logo.svg when that file exists; every other page
+    gets the plain Civic Mill logo.
+    """
+    where = "/" + folder.relative_to(ROOT).as_posix() + "/"
+    for f in sorted(ASSETS.glob("civic-mill-*-logo.svg")):
+        city = f.stem[len("civic-mill-"):-len("-logo")]
+        if f"/{city}/" in where or f"-{city}-" in where:
+            return f, "Civic Mill " + city.replace("-", " ").title()
+    return BRAND_FILE, BRAND_ALT
+
 
 # Masthead template. The first "#" heading is split on the first separator:
 #   "# The Saturday Board - The Foxconn Decision"
 # gives the title "The Saturday Board" and the subtitle "The Foxconn Decision".
 # The title keeps its size and the subtitle is stretched to its width. The
-# logo sits on the right, a little shorter than the title block, and it is the
-# logo that shrinks if the two do not fit side by side.
+# logos sit on the right, about as tall as the title block, and it is the
+# logos that shrink if the two do not fit side by side.
 TITLE_SPLIT = re.compile(r"\s+[-–—]\s+|:\s+")
 
 CSS = """
   .masthead{--mast:104px;display:flex;align-items:center;justify-content:space-between;
     gap:26px;margin:0 0 18px}
-  .masthead img{flex:0 1 auto;min-width:0;max-width:100%;
-    max-height:calc(var(--mast) * .72);width:auto;height:auto;display:block}
+  .marks{flex:0 1 auto;min-width:0;display:flex;flex-direction:column;
+    align-items:flex-end;gap:2px}
+  .marks img{display:block;width:auto;height:auto;min-width:0;max-width:100%}
+  .marks .brand{max-height:calc(var(--mast) * .7)}
+  /* the partner's logo sits under its caption and keeps its size when squeezed */
+  .partner{display:flex;flex-direction:column;align-items:flex-end;gap:4px;margin-right:6px;
+    white-space:nowrap;font:600 9.5px/1 ui-sans-serif,system-ui,sans-serif;
+    text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
+  .marks .partner img{flex:0 0 auto;max-width:none;height:calc(var(--mast) * .28)}
   .titleblock{display:flex;flex-direction:column;justify-content:center;
     height:var(--mast);flex:0 0 auto}
   .titleblock h1{margin:0;white-space:nowrap;
@@ -48,6 +78,10 @@ CSS = """
     text-transform:uppercase;color:var(--soft)}
   @media (max-width:720px){
     .masthead{--mast:64px;flex-direction:column-reverse;align-items:flex-start;gap:14px}
+    .marks{align-items:flex-start}
+    .marks .brand{max-height:84px;margin:0 0 0 -7px}
+    .partner{flex-direction:row;align-items:center;gap:8px;margin-right:0}
+    .marks .partner img{height:28px}
     .titleblock{height:auto}
     .titleblock h1,.titleblock .subtitle{white-space:normal}}
   :root{--ink:#1a1a1f;--soft:#5d5d68;--line:#d7d2c6;--paper:#fdfcf8;
@@ -182,13 +216,21 @@ def build(md):
                 block = f"<h1>{inline(parts[0])}</h1>"
                 if len(parts) > 1:
                     block += f'<div class="subtitle">{inline(parts[1])}</div>'
-                logo = ""
+                marks = ""
+                brand_file, brand_alt = brand_for(HERE)
+                brand_src = Path(os.path.relpath(brand_file, HERE)).as_posix()
+                if brand_file.exists():
+                    marks += f'<img class="brand" src="{html.escape(brand_src)}" alt="{html.escape(brand_alt)}">'
+                else:
+                    missing.append(brand_src)
                 logo_src = Path(os.path.relpath(LOGO_FILE, HERE)).as_posix()
                 if LOGO_FILE.exists():
-                    logo = f'<img src="{html.escape(logo_src)}" alt="{html.escape(LOGO_ALT)}">'
+                    marks += ('<div class="partner">In partnership with '
+                              f'<img src="{html.escape(logo_src)}" alt="{html.escape(LOGO_ALT)}"></div>')
                 else:
                     missing.append(logo_src)
-                heading = f'<header class="masthead"><div class="titleblock">{block}</div>{logo}</header>'
+                heading = (f'<header class="masthead"><div class="titleblock">{block}</div>'
+                           f'<div class="marks">{marks}</div></header>')
             out.append(heading)
             i += 1
             continue
@@ -287,10 +329,13 @@ def build_file(src):
     body, missing = build(md)
     title = re.search(r"^#\s+(.*)$", md, re.M)
     title = html.escape(title.group(1).strip()) if title else src.stem
+    icon = html.escape(Path(os.path.relpath(ICON_FILE, HERE)).as_posix())
     page = (
         "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n"
         "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
-        f"<title>{title}</title>\n<style>{CSS}</style>\n</head>\n<body>\n"
+        f"<title>{title}</title>\n"
+        f"<link rel=\"icon\" type=\"image/svg+xml\" href=\"{icon}\">\n"
+        f"<style>{CSS}</style>\n</head>\n<body>\n"
         f"<div class=\"sheet\">\n{body}\n</div>\n<script>{FIT_JS}</script>\n</body>\n</html>\n"
     )
     out.write_text(page, encoding="utf-8", newline="\n")
