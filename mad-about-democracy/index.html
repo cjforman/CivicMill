@@ -73,6 +73,11 @@
   .rsvp .soon{color:var(--soft)}
   .event + h2{border-top:0;margin-top:30px}
   .event h3 + p{margin-top:8px}
+  .qr{float:right;width:132px;margin:2px 0 10px 26px;text-align:center;
+    font:600 12px/1.3 ui-sans-serif,system-ui,sans-serif;color:var(--soft)}
+  .qr img{display:block;width:100%;height:auto;margin-bottom:5px;border:1px solid var(--line);background:#fff}
+  .event::after{content:"";display:block;clear:both}
+  @media (max-width:520px){.qr{width:100px;margin-left:14px}}
   .home{display:inline-block;margin-top:8px;font:600 13.5px/1.3 ui-sans-serif,system-ui,sans-serif;
     color:var(--soft);text-decoration:none}
   .home:hover{color:var(--red);text-decoration:underline}
@@ -117,9 +122,10 @@
     <div class="when">Wednesday 6 January 2027</div>
     <h3>The Deliberative Wave</h3>
     <div class="who">Andrew McNeely, Public Democracy Los Angeles</div>
+    <figure class="qr"><img src="qr-evening-1.png" alt="QR code for this evening's sign-up page" width="132" height="132"><figcaption>Scan to sign up</figcaption></figure>
     <p>Around the world, governments have started handing hard questions to groups of everyday people picked by lottery. It has now happened hundreds of times, often enough to earn a name: the deliberative wave.</p>
     <p>In our first evening, Andrew McNeely looks at what happens when you pick people by lottery, give them time and decent information, and ask them to make a judgement on a difficult problem. Where has it worked? Where hasn't it? What would it look like in Madison?</p>
-    <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
+    <p class="rsvp"><span class="soon">Sign-up is open: scan the code</span></p>
   </article>
   <article class="event" id="evening-2">
     <div class="when">Thursday 4 February 2027</div>
