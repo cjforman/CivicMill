@@ -5,201 +5,292 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mad About Democracy — Civic Mill Madison</title>
 <link rel="icon" type="image/svg+xml" href="../assets/civic-mill-mark.svg">
-<meta name="description" content="Six evening conversations on new ideas in democracy at Madison Central Library, January to June 2027, and three summer events on the way to Madison's first civic assembly.">
+<meta name="description" content="Six evenings to reimagine democracy at Madison Central Library, January to June 2027, and three major events on the way to Madison's first civic assembly.">
 <style>
-
-  :root{--ink:#1a1a1f;--soft:#5d5d68;--line:#d7d2c6;--paper:#fdfcf8;
-        --red:#c0392b;--wash:#f5f2ea}
+  :root{--ink:#1a1a1f;--soft:#5d5d68;--line:#d7d2c6;--paper:#fdfcf8;--red:#c0392b;--wash:#f5f2ea;
+        --navy:#16203c;--navy2:#1f2c50;--honey:#f0a51e;--cream:#fbf8f1}
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
   body{background:var(--wash);color:var(--ink);
-    font:16.5px/1.65 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
-  .sheet{max-width:52rem;margin:0 auto;background:var(--paper);
-    padding:56px 60px 72px;box-shadow:0 2px 24px rgba(40,36,28,.12)}
-  header{display:flex;align-items:center;justify-content:space-between;gap:26px;margin:0 0 22px}
-  h1{margin:0;font-size:52px;line-height:1;letter-spacing:-.015em}
-  h1 img{display:block;height:104px;width:auto;max-width:100%;margin:-9px 0 -9px -9px}
-  .kicker{margin-top:9px;font:600 15px/1 ui-sans-serif,system-ui,sans-serif;
-    text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
-  .partner{flex:0 1 auto;min-width:0;max-width:40%;text-decoration:none;
-    font:600 12px/1 ui-sans-serif,system-ui,sans-serif;
-    text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
-  .partner img{display:block;max-height:64px;max-width:100%;width:auto;height:auto;margin-top:9px}
-  h2{font-size:23px;line-height:1.25;margin:40px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
-  p{margin:0 0 15px}
+    font:16.5px/1.6 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
   a{color:inherit;text-decoration-color:var(--red);text-underline-offset:2px}
-  .lead{font-size:18.5px}
-  .tool{display:block;margin:26px 0 8px;padding:18px 22px;border-left:5px solid var(--red);
-    background:var(--wash);text-decoration:none}
-  .tool b{display:block;font-size:20px}
-  .tool span{font:14.5px/1.5 ui-sans-serif,system-ui,sans-serif;color:var(--soft)}
-  .tool:hover b{text-decoration:underline;text-decoration-color:var(--red)}
-  ul.docs{list-style:none;margin:0;padding:0;font:15px/1.5 ui-sans-serif,system-ui,sans-serif}
-  ul.docs li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
-  ul.docs li:last-child{border-bottom:0}
-  .what{min-width:0}
-  .what b{display:block;font-weight:650}
-  .what span{color:var(--soft)}
-  .fmt{flex:0 0 auto;white-space:nowrap}
-  .fmt a{margin-left:12px}
-  footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);
-    font:13.5px/1.55 ui-sans-serif,system-ui,sans-serif;color:var(--soft)}
-  @media (max-width:720px){
-    .sheet{padding:32px 16px 52px}
-    header{flex-direction:column;align-items:flex-start;gap:20px}
-    .partner{max-width:70%}
-    h1{font-size:38px}
-    h1 img{height:84px}
-    ul.docs li{flex-direction:column;gap:4px}
-    .fmt{white-space:normal}
-    .fmt a{margin:0 14px 0 0}
+  p{margin:0 0 13px}
+  .sans,.label,.tag,.facts,.go,.soon,.home,.date,.badge,footer,summary,.where{font-family:ui-sans-serif,system-ui,sans-serif}
+  .inner{max-width:70rem;margin:0 auto;padding:0 28px}
+
+  .hero{background:var(--navy);color:var(--cream);padding:16px 0 92px}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .topbar img{display:block;height:58px;width:auto;margin-left:-6px}
+  .home{font-weight:600;font-size:13.5px;color:#c9cfe0;text-decoration:none}
+  .home:hover{color:#fff;text-decoration:underline}
+  .banner{display:block;width:100%;max-width:500px;height:auto;margin:0 auto}
+  .tag{display:table;margin:16px auto 0;padding:8px 20px;border:1.5px solid var(--honey);border-radius:999px;
+    font-weight:650;font-size:15px;letter-spacing:.09em;text-transform:uppercase;color:var(--honey)}
+
+  .top{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:30px;align-items:stretch;margin:-68px 0 30px}
+  .next{position:relative;background:var(--paper);border-radius:6px;border-top:6px solid var(--red);
+    box-shadow:0 6px 30px rgba(22,32,60,.22);padding:24px 28px 26px}
+  .label{font-weight:700;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--red)}
+  .next h2{margin:6px 0 8px;font-size:38px;line-height:1.08;letter-spacing:-.01em}
+  .call{font-size:20px;line-height:1.45;margin:0 0 16px}
+  .call .cred{font-size:.74em;color:var(--soft)}
+  .action{display:flex;align-items:center;gap:18px;padding:14px 18px;background:var(--wash);border-left:5px solid var(--red);
+    font:14.5px/1.5 ui-sans-serif,system-ui,sans-serif}
+  .action .aq{flex:0 0 auto;display:block;line-height:0}
+  .action .aq img{display:block;width:112px;height:112px;border:1px solid var(--line);background:#fff}
+  .action .place{flex:1 1 auto;min-width:0}
+  .action .place b{font-size:16.5px}
+  .action .cta{margin-top:10px}
+  .action .pz{flex:0 0 auto;height:84px;width:auto;mix-blend-mode:multiply}
+  .go{display:inline-block;padding:10px 18px;background:var(--red);color:#fff;text-decoration:none;border-radius:4px;
+    font-weight:650;font-size:15.5px}
+  .go:hover{background:#a93226}
+  .soon{font-weight:600;font-size:14.5px;color:var(--soft)}
+
+  .tease{position:relative;display:flex;flex-direction:column;background:var(--honey);color:var(--navy);border-radius:6px;
+    box-shadow:0 6px 30px rgba(22,32,60,.22);padding:24px 26px 22px;text-decoration:none;overflow:hidden}
+  .tease .label{color:var(--navy)}
+  .tease .kick{margin:2px 0 0;font:700 25px/1.15 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+  .rot{display:grid;flex:1 1 auto;align-items:center;margin:14px 0;padding:16px 0;border-top:2px solid rgba(22,32,60,.28);
+    border-bottom:2px solid rgba(22,32,60,.28)}
+  .rot .it{grid-area:1/1;opacity:0;animation:rot var(--turn) infinite both}
+  .rot .it .ic{display:block;width:62px;height:62px;margin:0 0 10px}
+  .rot .it b{display:block;font-size:27px;line-height:1.14;letter-spacing:-.005em}
+  .tease .what{margin:8px 0 0;font:500 14.5px/1.45 ui-sans-serif,system-ui,sans-serif}
+  .tease .foot{margin:0;font:650 14.5px/1.4 ui-sans-serif,system-ui,sans-serif}
+  .tease:hover .foot{text-decoration:underline}
+  @media (prefers-reduced-motion:reduce){
+    .rot{display:block}
+    .rot .it{opacity:1;animation:none;margin:0 0 12px}
   }
-  .banner{display:block;width:100%;max-width:560px;height:auto;margin:6px auto 26px;mix-blend-mode:multiply}
-  .place{display:flex;align-items:center;gap:22px;margin:22px 0 6px}
-  .where{flex:1 1 auto;min-width:0;padding:16px 22px;background:var(--wash);border-left:5px solid var(--red);
-    font:15.5px/1.55 ui-sans-serif,system-ui,sans-serif}
-  .pizza{flex:0 0 auto;height:96px;width:auto;mix-blend-mode:multiply}
-  @media (max-width:720px){.place{gap:12px} .pizza{height:72px}}
-  .where b{font-size:17px}
-  .event{padding:20px 0 6px;border-bottom:1px solid var(--line)}
-  .event:last-of-type{border-bottom:0}
-  .when{font:600 13px/1.3 ui-sans-serif,system-ui,sans-serif;text-transform:uppercase;
-    letter-spacing:.08em;color:var(--red)}
-  .event h3{margin:6px 0 2px;font-size:24px;line-height:1.2}
-  .who{font:italic 16px/1.4 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
-    color:var(--soft);margin:0 0 10px}
-  .rsvp{font:600 14.5px/1.4 ui-sans-serif,system-ui,sans-serif}
-  .rsvp .go{display:inline-block;padding:8px 16px;background:var(--red);color:#fff;text-decoration:none;border-radius:3px}
-  .rsvp .soon{color:var(--soft)}
-  .event + h2{border-top:0;margin-top:30px}
-  .event h3 + p{margin-top:8px}
-  .qr{float:right;width:132px;margin:2px 0 10px 26px;text-align:center;
-    font:600 12px/1.3 ui-sans-serif,system-ui,sans-serif;color:var(--soft)}
-  .qr img{display:block;width:100%;height:auto;margin-bottom:5px;border:1px solid var(--line);background:#fff}
-  .event::after{content:"";display:block;clear:both}
-  @media (max-width:520px){.qr{width:100px;margin-left:14px}}
-  .home{display:inline-block;margin-top:8px;font:600 13.5px/1.3 ui-sans-serif,system-ui,sans-serif;
-    color:var(--soft);text-decoration:none}
-  .home:hover{color:var(--red);text-decoration:underline}
-  @media print{.sheet{box-shadow:none} .event{break-inside:avoid}}
+
+  .cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:30px;align-items:start}
+  .panel{background:var(--paper);border-radius:6px;box-shadow:0 1px 10px rgba(40,36,28,.09);
+    padding:24px 28px 12px;margin:0 0 30px}
+  .panel>h2{margin:0 0 4px;font-size:25px;line-height:1.2}
+  .panel>.sub{margin:0 0 6px;font:600 13px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+    text-transform:uppercase;color:var(--soft)}
+  .side .panel{padding:22px 24px 10px}
+  .side .panel>h2{font-size:21px;margin-bottom:10px}
+  .side p{font-size:15.5px}
+
+  .ev{display:grid;grid-template-columns:74px minmax(0,1fr);gap:0 20px;padding:18px 0 14px;border-top:1px solid var(--line)}
+  .ev:first-of-type{border-top:0}
+  .date{text-align:center;line-height:1.1;color:var(--navy);padding-top:3px}
+  .date .m{display:block;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+  .date .d{display:block;font-weight:700;font-size:34px}
+  .date .w{display:block;font-weight:600;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+  .ev h3{margin:0;font-size:22px;line-height:1.2}
+  .ev .who{font-style:italic;color:var(--soft);margin:1px 0 7px}
+  .ev p{margin:0 0 8px}
+  .badge{display:inline-block;vertical-align:3px;margin-left:8px;padding:2px 8px;border-radius:999px;background:var(--red);
+    color:#fff;font-weight:700;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+  .ev.past{opacity:.55}
+  .ev.tba .date .d{font-size:15px;line-height:1.25;padding-top:4px}
+  details{margin:0 0 8px}
+  summary{cursor:pointer;font-weight:600;font-size:13.5px;color:var(--soft)}
+  details p{margin-top:8px;font-size:15.5px}
+  .ev .go{padding:7px 14px;font-size:14px}
+  .rsvp{margin:2px 0 4px}
+
+  .where{margin:4px 0 14px;padding:13px 16px;background:var(--wash);border-left:4px solid var(--red);font-size:14.5px;line-height:1.5;
+    display:flex;align-items:center;gap:12px}
+  .where b{font-size:15.5px}
+  .where img{flex:0 0 auto;height:60px;width:auto;mix-blend-mode:multiply}
+  .partner{display:block;margin:6px 0 12px;font:600 11.5px/1 ui-sans-serif,system-ui,sans-serif;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--soft);text-decoration:none}
+  .partner img{display:block;height:54px;width:auto;margin-top:8px}
+  .more{display:block;margin:0 0 14px;font:650 15px/1.4 ui-sans-serif,system-ui,sans-serif;text-decoration:none;color:var(--red)}
+  .more:hover{text-decoration:underline}
+  footer{margin:6px 0 40px;padding-top:14px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.55;color:var(--soft)}
+
+  @media (max-width:860px){
+    .cols{grid-template-columns:minmax(0,1fr)}
+    .top{grid-template-columns:minmax(0,1fr);gap:22px}
+  }
+  @media (max-width:560px){
+    .inner{padding:0 14px}
+    .hero{padding:16px 0 84px}
+    .topbar img{height:52px}
+    .tag{font-size:12.5px;padding:8px 14px}
+    .action{gap:12px;padding:13px 14px;align-items:flex-start}
+    .action .aq{display:none}
+    .action .pz{height:64px}
+    .rot .it b{font-size:24px}
+    .next{padding:20px 18px 18px}
+    .next h2{font-size:30px}
+    .call{font-size:18px}
+    .panel{padding:20px 18px 8px}
+    .ev{grid-template-columns:58px minmax(0,1fr);gap:0 14px}
+    .date .d{font-size:28px}
+  }
+  @media print{.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact} .panel,.next,.tease{box-shadow:none} .ev,.next,.tease{break-inside:avoid} .rot{display:block} .rot .it{opacity:1;animation:none}}
+  .tease{--turn:12s}
+  @keyframes rot{0%{opacity:0;transform:translateY(10px)}4.00%,29.33%{opacity:1;transform:none}33.33%,100%{opacity:0;transform:translateY(-10px)}}
 </style>
 </head>
 <body>
-<div class="sheet">
-  <header>
-    <div>
-      <h1><a href="../index.html"><img src="../assets/civic-mill-madison-logo.svg" alt="Civic Mill Madison"></a></h1>
+<div class="hero">
+  <div class="inner">
+    <div class="topbar">
+      <a href="../index.html"><img src="civic-mill-madison-reversed.svg" alt="Civic Mill Madison"></a>
       <a class="home" href="../index.html">← Civic Mill home</a>
     </div>
-    <a class="partner" href="https://sortitionusa.org/">
-      In partnership with
-      <img src="../assets/sortition-usa-logo.png" alt="Sortition USA">
+    <img class="banner" src="banner-dark.png" alt="Are you Mad About Democracy?">
+    <div class="tag">Six evenings to reimagine democracy</div>
+  </div>
+</div>
+
+<div class="inner">
+  <div class="top">
+    <section class="next" id="next">
+      <div class="label">Next evening · Wednesday 6 January · 7:30 pm</div>
+      <h2>The Deliberative Wave</h2>
+      <p class="call">Andrew McNeely <span class="cred">(Public Democracy Los Angeles)</span> will explore civic lotteries as a possible upgrade to our democracy.</p>
+      <div class="action">
+        <a class="aq" href="https://www.eventbrite.com/e/mad-about-democracy-1-the-deliberative-wave-tickets-2006743330321"><img src="qr-evening-1.png" alt="QR code for the sign-up page" width="112" height="112"></a>
+        <div class="place"><b>Madison Central Library, <span style="white-space:nowrap">Rooms 301 &amp; 302</span></b><br>201 W. Mifflin Street, Madison, WI 53703<br>Wednesday 6 January, 7:30 to 8:30 pm · Free, and so is the pizza
+          <div class="cta"><a class="go" href="https://www.eventbrite.com/e/mad-about-democracy-1-the-deliberative-wave-tickets-2006743330321">Let us know you're coming →</a></div></div>
+        <img class="pz" src="pizza.png" alt="Free pizza">
+      </div>
+    </section>
+    <a class="tease" href="#assembly">
+      <div class="label">Don't miss out</div>
+      <p class="kick">Major events</p>
+      <p class="what">Three larger events in summer 2027, on the way to Madison's first civic assembly.</p>
+      <div class="rot">
+        <div class="it" style="animation-delay:0s"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 7a17 17 0 0 0-10 30.8c2 1.6 3 3.4 3 5.2v2h14v-2c0-1.8 1-3.6 3-5.2A17 17 0 0 0 32 7z"/><path d="M26 52h12M28 58h8M32 45V32M26 27l6 5 6-5"/></svg><b>Vision competition</b></div>
+        <div class="it" style="animation-delay:4s"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="13" width="52" height="38" rx="4"/><path d="M6 23h52M6 41h52"/><path d="M15 13v10M24 13v10M33 13v10M42 13v10M51 13v10M15 41v10M24 41v10M33 41v10M42 41v10M51 41v10"/><path d="M28 27.5l9 4.5-9 4.5z" fill="currentColor"/></svg><b>Film screening: "Goodbye Elections. Hello Democracy."</b></div>
+        <div class="it" style="animation-delay:8s"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="9"/><circle cx="54" cy="32" r="4.2" fill="currentColor" stroke="none"/><circle cx="47.6" cy="47.6" r="4.2" fill="currentColor" stroke="none"/><circle cx="32" cy="54" r="4.2" fill="currentColor" stroke="none"/><circle cx="16.4" cy="47.6" r="4.2" fill="currentColor" stroke="none"/><circle cx="10" cy="32" r="4.2" fill="currentColor" stroke="none"/><circle cx="16.4" cy="16.4" r="4.2" fill="currentColor" stroke="none"/><circle cx="32" cy="10" r="4.2" fill="currentColor" stroke="none"/><circle cx="47.6" cy="16.4" r="4.2" fill="currentColor" stroke="none"/></svg><b>Mock citizens' assembly</b></div>
+      </div>
+      <p class="foot">Keep an eye open for these events →</p>
     </a>
-  </header>
-
-  <img class="banner" src="banner.png" alt="Are you Mad About Democracy?">
-
-  <p class="lead">Your phone gets an update every few months. Our democracy has had the same core design since 1787!</p>
-
-  <p>Civic Mill Madison believes democracy can be updated too. One of the newest ideas is also one of the oldest. In Ancient Athens, citizens were picked by lottery to judge the laws they lived by. Ireland has used the same idea to help change its constitution. Given time, good information and a fair process, regular people can make great decisions together.</p>
-  <p>That is one idea among many. If you are Mad About Democracy too, join us for six evening conversations on new ideas in democracy, and on what Madison could try today to form a more perfect union.</p>
-
-  <div class="place">
-    <div class="where"><b>Madison Central Library, Rooms 301 &amp; 302</b><br>
-    201 W. Mifflin Street, Madison, WI 53703 · 7:30 to 8:30 pm · Free, and so is the pizza</div>
-    <img class="pizza" src="pizza.png" alt="Free pizza">
   </div>
 
-  <h2 id="evenings">Six evenings</h2>
+  <div class="cols">
+    <div class="main">
+      <section class="panel" id="evenings">
+        <h2>Monthly evenings</h2>
+        <p class="sub">Madison Central Library · 7:30 to 8:30 pm · free pizza</p>
+    <article class="ev" id="evening-1">
+      <div class="date"><span class="m">Jan</span><span class="d">6</span><span class="w">Wed</span></div>
+      <div>
+        <h3>The Deliberative Wave<span class="badge">Next</span></h3>
+        <div class="who">Andrew McNeely, Public Democracy Los Angeles</div>
+        <p>Six evenings on new ideas in democracy for Madison. First: what happens when everyday people are picked by lottery to decide?</p>
+        <details><summary>More about this evening</summary><p>Around the world, governments have started handing hard questions to groups of everyday people picked by lottery. It has now happened hundreds of times, often enough to earn a name: the deliberative wave.</p><p>In our first evening, Andrew McNeely looks at what happens when you pick people by lottery, give them time and decent information, and ask them to make a judgement on a difficult problem. Where has it worked? Where hasn't it? What would it look like in Madison?</p></details>
+        <p class="rsvp"><a class="go" href="https://www.eventbrite.com/e/mad-about-democracy-1-the-deliberative-wave-tickets-2006743330321">Let us know you're coming →</a></p>
+      </div>
+    </article>
+    <article class="ev" id="evening-2">
+      <div class="date"><span class="m">Feb</span><span class="d">4</span><span class="w">Thu</span></div>
+      <div>
+        <h3>Assemblies, Juries, Forums, &amp; Lotteries</h3>
+        <div class="who">Ian Troesoyer</div>
+        <p>Citizens' assembly, citizens' jury, forum, civic lottery: what is the difference, and which one would suit Madison?</p>
+        <details><summary>More about this evening</summary><p>Citizens' assembly, citizens' jury, community forum, civic lottery. The names get used as if they all meant the same thing, and they don't.</p><p>Ian Troesoyer sorts them out: how each one chooses its people, how long it meets, what it is asked to do, and what happens to its answer afterwards. Then it's over to you. Which one would suit a question Madison is stuck on?</p></details>
+        <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
+      </div>
+    </article>
+    <article class="ev" id="evening-3">
+      <div class="date"><span class="m">Mar</span><span class="d">4</span><span class="w">Thu</span></div>
+      <div>
+        <h3>Georgism &amp; Impact-Weighted Voting</h3>
+        <div class="who">Keith Coffman, PhD</div>
+        <p>Should we tax land instead of work? Should your vote count more if a decision affects you more? The answers may be surprisingly related.</p>
+        <details><summary>More about this evening</summary><p>In his book Progress &amp; Poverty, Henry George noticed that rents always seem to rise in lock step with technological and economic development, including both private and public investment. This is no coincidence! His conclusion: instead of taxing labor, we should tax ownership of the land itself to pay for public spending, and return any leftovers equally to everyone. In essence: share the land, while preserving our system of private ownership.</p><p>But not all public spending affects all land equally. We extend this conception of land rents to quantify the effects of public spending, allocate tax burdens for specific initiatives, and even allocate voting power itself. Should your vote count more if a decision affects you more? Should we have taxation without representation? Should we have representation without taxation? Come discuss with your fellow Madisonians for a lively evening.</p></details>
+        <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
+      </div>
+    </article>
+    <article class="ev" id="evening-4">
+      <div class="date"><span class="m">Apr</span><span class="d">1</span><span class="w">Thu</span></div>
+      <div>
+        <h3>Courageous Citizens</h3>
+        <div class="who">Braver Angels</div>
+        <p>Braver Angels on how to sit down with people you disagree with, and why it takes courage. Free pizza, real conversation.</p>
+        <details><summary>More about this evening</summary><p>Braver Angels brings together people from opposite sides of the political divide. The aim is to understand each other, which is harder than it sounds and takes some courage.</p><p>A speaker from Braver Angels shows how it's done and what it could mean for the way Madison makes its decisions. Could you do it? With your neighbor? With your uncle?</p></details>
+        <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
+      </div>
+    </article>
+    <article class="ev" id="evening-5">
+      <div class="date"><span class="m">May</span><span class="d">5</span><span class="w">Wed</span></div>
+      <div>
+        <h3>The Civic Mill</h3>
+        <div class="who">Chris Forman, PhD, FRSA</div>
+        <p>A noticeboard, a lot of sticky notes and a real decision from the Capitol. How a farmers' market crowd makes up its mind.</p>
+        <details><summary>More about this evening</summary><p>On market Saturdays a noticeboard goes up at the Dane County Farmers' Market with a real decision from the State Capitol on it. Visitors write down what worries them, add an idea of their own, and file it beside the ideas it's most like. Nobody runs the discussion. By the end of the day the board has reached its own answer, and we set it beside what the Capitol actually did.</p><p>Chris Forman explains how the board works, what the market crowd made of the Foxconn deal, and how you could run a board yourself.</p></details>
+        <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
+      </div>
+    </article>
+    <article class="ev" id="evening-6">
+      <div class="date"><span class="m">Jun</span><span class="d">2</span><span class="w">Wed</span></div>
+      <div>
+        <h3>American Adventures in Democracy</h3>
+        <div class="who">Leonora Camner</div>
+        <p>Americans have been trying new kinds of democracy for years. What worked, what didn't, and what should Madison try first?</p>
+        <details><summary>More about this evening</summary><p>Ireland and Paris get the headlines, but Americans have been trying new kinds of democracy too, in towns, counties and states across the country. Most of us have never heard about any of it.</p><p>Leonora Camner takes us through the experiments closer to home: what was tried, what worked, and what Madison could borrow. We end the series with the obvious question. What should Madison try first?</p></details>
+        <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
+      </div>
+    </article>
+      </section>
 
-  <p>A speaker makes the case in a short talk, and then we spend the rest of the hour arguing about it. Would it work here? Who would run it? Who gets left out? What breaks? You are warmly invited to decide that it's a bad idea. We aim to stimulate, not preach.</p>
-  <p>The main thing holding these ideas back is that not enough people have heard of them. That's the job of these evenings. They are for anyone in Madison who wants to shore up democracy, and who would like to meet the other people in the city who feel the same way.</p>
+      <section class="panel" id="assembly">
+        <h2>Major events</h2>
+        <p class="sub">On the way to Madison's first civic assembly</p>
+        <p>These six evenings are the start of something bigger. Our goal is Madison's first civic assembly: a group of everyday residents, picked by lottery, who are given time and good information and asked to work through a real question for the city.</p>
+        <p>On the way there we will host three larger events over the summer of 2027: a vision competition, a screening of Adam Cronkright's documentary "Goodbye Elections. Hello Democracy.", and a mock civic assembly.</p>
+    <article class="ev tba" id="summer-1">
+      <div class="date"><span class="m">Summer</span><span class="d">2027</span></div>
+      <div>
+        <h3>Vision competition</h3>
+        <p>Details to be announced.</p>
+        <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
+      </div>
+    </article>
+    <article class="ev tba" id="summer-2">
+      <div class="date"><span class="m">Summer</span><span class="d">2027</span></div>
+      <div>
+        <h3>Film screening: "Goodbye Elections. Hello Democracy."</h3>
+        <p>Adam Cronkright's documentary follows thirty Michigan residents, picked by lottery in 2020, as they try to agree on how their state should respond to the pandemic.</p>
+        <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
+      </div>
+    </article>
+    <article class="ev tba" id="summer-3">
+      <div class="date"><span class="m">Summer</span><span class="d">2027</span></div>
+      <div>
+        <h3>Mock citizens' assembly</h3>
+        <p>A practice run. A room of Madison residents works through a real question the way a full assembly would.</p>
+        <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
+      </div>
+    </article>
+      </section>
+    </div>
 
-  <!-- When an Eventbrite page is live, replace that event's
-       <span class="soon">Sign-up opens soon</span> with
-       <a class="go" href="EVENTBRITE ADDRESS">Let us know you're coming →</a> -->
-  <article class="event" id="evening-1">
-    <div class="when">Wednesday 6 January 2027</div>
-    <h3>The Deliberative Wave</h3>
-    <div class="who">Andrew McNeely, Public Democracy Los Angeles</div>
-    <figure class="qr"><a href="https://www.eventbrite.com/e/2006743330321"><img src="qr-evening-1.png" alt="QR code for this evening's sign-up page" width="132" height="132"></a><figcaption>Scan to sign up</figcaption></figure>
-    <p>Around the world, governments have started handing hard questions to groups of everyday people picked by lottery. It has now happened hundreds of times, often enough to earn a name: the deliberative wave.</p>
-    <p>In our first evening, Andrew McNeely looks at what happens when you pick people by lottery, give them time and decent information, and ask them to make a judgement on a difficult problem. Where has it worked? Where hasn't it? What would it look like in Madison?</p>
-    <p class="rsvp"><a class="go" href="https://www.eventbrite.com/e/2006743330321">Let us know you're coming →</a></p>
-  </article>
-  <article class="event" id="evening-2">
-    <div class="when">Thursday 4 February 2027</div>
-    <h3>Assemblies, Juries, Forums, &amp; Lotteries</h3>
-    <div class="who">Ian Troesoyer</div>
-    <p>Citizens' assembly, citizens' jury, community forum, civic lottery. The names get used as if they all meant the same thing, and they don't.</p>
-    <p>Ian Troesoyer sorts them out: how each one chooses its people, how long it meets, what it is asked to do, and what happens to its answer afterwards. Then it's over to you. Which one would suit a question Madison is stuck on?</p>
-    <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
-  </article>
-  <article class="event" id="evening-3">
-    <div class="when">Thursday 4 March 2027</div>
-    <h3>Georgism &amp; Impact-Weighted Voting</h3>
-    <div class="who">Keith Coffman, PhD</div>
-    <p>In his book Progress &amp; Poverty, Henry George noticed that rents always seem to rise in lock step with technological and economic development, including both private and public investment. This is no coincidence! His conclusion: instead of taxing labor, we should tax ownership of the land itself to pay for public spending, and return any leftovers equally to everyone. In essence: share the land, while preserving our system of private ownership.</p>
-    <p>But not all public spending affects all land equally. We extend this conception of land rents to quantify the effects of public spending, allocate tax burdens for specific initiatives, and even allocate voting power itself. Should your vote count more if a decision affects you more? Should we have taxation without representation? Should we have representation without taxation? Come discuss with your fellow Madisonians for a lively evening.</p>
-    <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
-  </article>
-  <article class="event" id="evening-4">
-    <div class="when">Thursday 1 April 2027</div>
-    <h3>Courageous Citizens</h3>
-    <div class="who">Braver Angels</div>
-    <p>Braver Angels brings together people from opposite sides of the political divide. The aim is to understand each other, which is harder than it sounds and takes some courage.</p>
-    <p>A speaker from Braver Angels shows how it's done and what it could mean for the way Madison makes its decisions. Could you do it? With your neighbor? With your uncle?</p>
-    <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
-  </article>
-  <article class="event" id="evening-5">
-    <div class="when">Wednesday 5 May 2027</div>
-    <h3>The Civic Mill</h3>
-    <div class="who">Chris Forman, PhD, FRSA</div>
-    <p>On market Saturdays a noticeboard goes up at the Dane County Farmers' Market with a real decision from the State Capitol on it. Visitors write down what worries them, add an idea of their own, and file it beside the ideas it's most like. Nobody runs the discussion. By the end of the day the board has reached its own answer, and we set it beside what the Capitol actually did.</p>
-    <p>Chris Forman explains how the board works, what the market crowd made of the Foxconn deal, and how you could run a board yourself.</p>
-    <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
-  </article>
-  <article class="event" id="evening-6">
-    <div class="when">Wednesday 2 June 2027</div>
-    <h3>American Adventures in Democracy</h3>
-    <div class="who">Leonora Camner</div>
-    <p>Ireland and Paris get the headlines, but Americans have been trying new kinds of democracy too, in towns, counties and states across the country. Most of us have never heard about any of it.</p>
-    <p>Leonora Camner takes us through the experiments closer to home: what was tried, what worked, and what Madison could borrow. We end the series with the obvious question. What should Madison try first?</p>
-    <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
-  </article>
+    <aside class="side">
+      <section class="panel">
+        <h2>The Mad About Democracy series</h2>
+        <p>Your phone gets an update every few months. Our democracy has had the same core design since 1787!</p>
+        <p>Civic Mill Madison believes democracy can be updated too. One of the newest ideas is also one of the oldest. In Ancient Athens, citizens were picked by lottery to judge the laws they lived by. Ireland has used the same idea to help change its constitution. Given time, good information and a fair process, regular people can make great decisions together.</p>
+        <p>That is one idea among many. If you are Mad About Democracy too, join us for six evening conversations on new ideas in democracy, and on what Madison could try today to form a more perfect union.</p>
+      </section>
 
-  <h2 id="assembly">Where this is heading: Madison's first civic assembly</h2>
+      <section class="panel">
+        <h2>How each evening works</h2>
+        <p>A speaker makes the case in a short talk, and then we spend the rest of the hour arguing about it. Would it work here? Who would run it? Who gets left out? What breaks? You are warmly invited to decide that it's a bad idea. We aim to stimulate, not preach.</p>
+        <p>The main thing holding these ideas back is that not enough people have heard of them. That's the job of these evenings. They are for anyone in Madison who wants to shore up democracy, and who would like to meet the other people in the city who feel the same way.</p>
+        <div class="where"><div><b>Madison Central Library, Rooms 301 &amp; 302</b><br>201 W. Mifflin Street, Madison, WI 53703<br>7:30 to 8:30 pm · Free, and so is the pizza</div>
+        <img src="pizza.png" alt="Free pizza"></div>
+      </section>
 
-  <p>These six evenings are the start of something bigger. Our goal is Madison's first civic assembly: a group of everyday residents, picked by lottery, who are given time and good information and asked to work through a real question for the city.</p>
-  <p>On the way there we will host three larger events over the summer of 2027: a vision competition, a screening of Adam Cronkright's documentary "Goodbye Elections. Hello Democracy.", and a mock civic assembly.</p>
-
-  <article class="event" id="summer-1">
-    <div class="when">Summer 2027 · date to be announced</div>
-    <h3>Vision competition</h3>
-    <p>Details to be announced.</p>
-    <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
-  </article>
-  <article class="event" id="summer-2">
-    <div class="when">Summer 2027 · date to be announced</div>
-    <h3>Film screening: "Goodbye Elections. Hello Democracy."</h3>
-    <p>Adam Cronkright's documentary follows thirty Michigan residents, picked by lottery in 2020, as they try to agree on how their state should respond to the pandemic.</p>
-    <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
-  </article>
-  <article class="event" id="summer-3">
-    <div class="when">Summer 2027 · date to be announced</div>
-    <h3>Mock citizens' assembly</h3>
-    <p>A practice run. A room of Madison residents works through a real question the way a full assembly would.</p>
-    <p class="rsvp"><span class="soon">Sign-up opens soon</span></p>
-  </article>
-
-  <h2>Who we are</h2>
-
-  <p>Civic Mill Madison runs <a href="../madison/index.html">the Saturday Board</a> at the Dane County Farmers' Market: a big noticeboard covered in sticky notes, where the market crowd works out its own answer to a real decision from the State Capitol. If you'd like to help run it, come and say hello at any of these evenings.</p>
-
-  <a class="tool" href="../index.html">
-    <b>Civic Mill →</b>
-    <span>Who we are, the key idea, and the Saturday Board at the farmers' market.</span>
-  </a>
+      <section class="panel">
+        <h2>Who we are</h2>
+        <p>Civic Mill Madison runs <a href="../madison/index.html">the Saturday Board</a> at the Dane County Farmers' Market: a big noticeboard covered in sticky notes, where the market crowd works out its own answer to a real decision from the State Capitol. If you'd like to help run it, come and say hello at any of these evenings.</p>
+        <a class="more" href="../index.html">Civic Mill →</a>
+        <a class="partner" href="https://sortitionusa.org/">In partnership with
+          <img src="../assets/sortition-usa-logo.png" alt="Sortition USA"></a>
+      </section>
+    </aside>
+  </div>
 
   <footer>
     Mad About Democracy is run by <a href="../madison/index.html">Civic Mill Madison</a>, part of
